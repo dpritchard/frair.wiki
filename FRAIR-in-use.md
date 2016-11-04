@@ -1,17 +1,17 @@
 | Consumer                                         | Resource                                       | FR Type   | *FRAIR* response 	| Reference                                       		                                                                                                                                     
 |--------------------------------------------------|------------------------------------------------|-----------|-------------------|--------------------------------------------------------
-| Native vs. invasive *Gammarus*                   | Macroinvertebrates                             | II     	| `rogersII`   		| [Paterson et al. 2014. Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.12292) 
-| Native vs. invasive *Gammarus*                   | Macroinvertebrates                            	| II     	| `rogersII`   		| Bovy et al. 2014. Biological Invasions                 
-| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | II     	| `rogersII`   		| Barrios-O’Neill et al. 2014. Journal of Animal Ecology 
-| *Hemimysis anomala*                              | Cladocera                                      | II     	| `rogersII`   		| Iacarella et al. 2015. Diversity and Distributions     
-| *Gammarus* sp.                                   | *Hemimysis*                                    | II/III 	| `flexnr`     		| Barrios-O’Neill et al. 2015 Functional Ecology         
-| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | II     	| `rogersII`   		| Barrios-O’Neill et al. 2014 Freshwater Ecology         
-| *Carcinus maenas*                                | *Mytilus edulis*                               | II     	| `rogersII`   		| Calderwood et al. 2016. Aquaculture                    
-| Copepods                                         | *Cladocera*                                    | II/III 	| `flexnr`     		| Wasserman et al. 2016. Journal of Plankton Research    
-| Invasive *Pacifastacus* vs. invasive *Eriocheir* | *Gammarus pulex*                               | II     	| `rogersII`   		| Rosewarne et al. 2016. Freshwater Biology              					
-| Isopod *Porcellio scaber*                        | Fungi                                          | III    	| NA (`frair_test`)	| Crowther et al. 2015. Proceedings of the National Academy of Sciences                               
-| Dragonfly *Anax*                                 | Salamander larvae (*Ambystoma annulatum*)		| II     	|             		| Anderson 2016. Journal of Zoology 		
-|                                                  |                                                |        	|             		| Cowan et al. 2016. Coral Reefs			
-|                                                  |                                                |        	|             		| Giacoletti et al. 2016. Hydrobiologia		
-| Native *Gammarus* vs. invasive *Dikerogammarus*  | Fish eggs (*Salmo trutta*, *Cyprinus carpio*   | II     	| `rogersII`   		| Taylor & Dunn 2016 Biological Invasions 
+| Native vs. invasive *Gammarus*                   | Macroinvertebrates                             | II     	| `rogersII`   		| [Paterson et al. 2015. Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.12292) 
+| Native vs. invasive *Gammarus*                   | Macroinvertebrates                            	| II     	| `rogersII`   		| [Bovy et al. 2014. Biological Invasions](https://doi.org/10.1007/s10530-014-0751-9)             
+| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | II     	| `rogersII`   		| [Barrios-O’Neill et al. 2014. Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.12155)
+| *Hemimysis anomala*                              | Cladocera                                      | II     	| `rogersII`   		| [Iacarella et al. 2015. Diversity and Distributions](https://doi.org/10.1111/ddi.12318)
+| *Gammarus* sp.                                   | *Hemimysis*                                    | II/III 	| `flexnr`     		| [Barrios-O’Neill et al. 2015 Functional Ecology](https://doi.org/10.1111/1365-2435.12347)
+| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | II     	| `rogersII`   		| [Barrios-O’Neill et al. 2014 Freshwater Biology](https://doi.org/10.1111/fwb.12423)
+| *Carcinus maenas*                                | *Mytilus edulis*                               | II     	| `rogersII`   		| [Calderwood et al. 2016. Aquaculture](https://doi.org/10.1016/j.aquaculture.2014.08.023)
+| Copepods                                         | *Cladocera*                                    | II/III 	| `flexnr`     		| [Wasserman et al. 2016. Journal of Plankton Research](https://doi.org/10.1002/ecs2.1239)
+| Invasive *Pacifastacus* vs. invasive *Eriocheir* | *Gammarus pulex*                               | II     	| `rogersII`   		| [Rosewarne et al. 2016. Freshwater Biology](https://doi.org/10.1111/fwb.12717)
+| Isopod *Porcellio scaber*                        | Fungi                                          | III    	| NA (`frair_test`)	| [Crowther et al. 2015. Proceedings of the National Academy of Sciences](https://doi.org/10.1073/pnas.1502956112)                              
+| Dragonfly *Anax* sp.                             | Salamander larvae (*Ambystoma annulatum*)		| II     	| `rogersII`   		| [Anderson 2016. Journal of Zoology](https://doi.org/10.1111/jzo.12376)
+| Damselfish           					           | Crown-of-thorns starfish (*Acanthaster* sp.)   | II/III   	| NA (`frair_test`) | [Cowan et al. 2016. Coral Reefs](https://doi.org/10.1007/s00338-016-1491-3)
+| Whelk (*Stramonita haemastoma*)                  | Four prey species                              | II/III   	| `rogersII`  		| [Giacoletti et al. 2016. Hydrobiologia](https://doi.org/10.1007/s10750-016-2645-6)		
+| Native *Gammarus* vs. invasive *Dikerogammarus*  | Fish eggs (*Salmo trutta*, *Cyprinus carpio*   | II     	| `rogersII`   		| [Taylor & Dunn 2016 Biological Invasions](https://doi.org/10.1007/s10530-016-1265-4)
 
