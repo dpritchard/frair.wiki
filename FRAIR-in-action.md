@@ -1,0 +1,17 @@
+| Consumer                                         | Resource                                       | Design          | FR Type     | *FRAIR* response 	| Reference                                       			|                                                                                                                                    
+|--------------------------------------------------|------------------------------------------------|-----------------|-------------|-------------------|--------------------------------------------------------|
+| Native vs. invasive *Gammarus*                   | Macroinvertebrates                             | Non-replacement | Type II     | rogersII    		| Paterson et al. 2014. Journal of Animal Ecology        |
+| Native vs. invasive *Gammarus*                   | Macroinvertebrates                            	| Non-replacement | Type II     | rogersII    		| Bovy et al. 2014. Biological Invasions                 |
+| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | Non-replacement | Type II     | rogersII    		| Barrios-O’Neill et al. 2014. Journal of Animal Ecology |
+| *Hemimysis anomala*                              | Cladocera                                      | Non-replacement | Type II     | rogersII    		| Iacarella et al. 2015. Diversity and Distributions     |
+| *Gammarus* sp.                                   | *Hemimysis *                                   | Non-replacement | Type II/III | flexnr     		| Barrios-O’Neill et al. 2015 Functional Ecology         |
+| Native *Mysis* vs. invasive *Hemimysis*          | Cladocera                                      | Non-replacement | Type II     | rogersII    		| Barrios-O’Neill et al. 2014 Freshwater Ecology         |
+| *Carcinus maenas*                                | *Mytilus edulis*                               | Non-replacement | Type II     | rogersII    		| Calderwood et al. 2016. Aquaculture                    |
+| Copepods                                         | *Cladocera*                                    | Non-replacement | Type II/III | flexnr      		| Wasserman et al. 2016. Journal of Plankton Research    |
+| Invasive *Pacifastacus* vs. invasive *Eriocheir* | *Gammarus pulex*                               | Non-replacement | Type II     | rogersII    		| Rosewarne et al. 2016. Freshwater Biology              					|
+| Isopod *Porcellio scaber*                        | Fungi                                          | Non-replacement | Type III    | frair\_test 		| Crowther et al. 2015. Proceedings of the National Academy of Sciences 		|                               
+| Dragonfly *Anax*                                 | Salamander larvae (*Ambystoma annulatum*)		| Non-replacement | Type II     |             		| Anderson 2016. Journal of Zoology 										|
+|                                                  |                                                |                 |             |             		| Cowan et al. 2016. Coral Reefs											|
+|                                                  |                                                |                 |             |             		| Giacoletti et al. 2016. Hydrobiologia										|
+| Native *Gammarus* vs. invasive *Dikerogammarus*  | Fish eggs (*Salmo trutta*, *Cyprinus carpio*   | Non-replacement | Type II     | rogersII    		| Taylor & Dunn 2016 Biological Invasions |
+
