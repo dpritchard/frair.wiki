@@ -14,4 +14,4 @@
 | Damselfish           					           | Crown-of-thorns starfish (*Acanthaster* sp.)   | II/III   	| NA (`frair_test`) | [Cowan et al. 2016. Coral Reefs](https://doi.org/10.1007/s00338-016-1491-3)
 | Whelk (*Stramonita haemastoma*)                  | Four prey species                              | II/III   	| `rogersII`  		| [Giacoletti et al. 2016. Hydrobiologia](https://doi.org/10.1007/s10750-016-2645-6)		
 | Native *Gammarus* vs. invasive *Dikerogammarus*  | Fish eggs (*Salmo trutta*, *Cyprinus carpio*   | II     	| `rogersII`   		| [Taylor & Dunn 2016 Biological Invasions](https://doi.org/10.1007/s10530-016-1265-4)
-
+| Mussels (*Mytilus galloprovincialis*) 		   | Seven different "prey"							| I/II		|					| [Montalto et al. 2016 Aquaculture](https://doi.org/10.1016/j.aquaculture.2016.10.030)
